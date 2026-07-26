@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人小管家"
+  short_description: "把杂乱待办收进系统，守住当前主线，只留下今天该做的下一步"
+  default_prompt: "Use $personal-task-butler to decide what I should do next without reopening every task."
